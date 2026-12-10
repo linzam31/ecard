@@ -4,394 +4,230 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#8482D6">
-    <title>Lin Sai Daniela Zambrano | eCard ADSO</title>
-    <link rel="manifest" href="./manifest.json">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <title>Bootstrap Demo</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <style>
-        :root {
-            --lavanda: #8482D6;
-            --indigo: #16142C;
-            --voltio: #C6FF24;
-        }
-
         body {
-            background-color: var(--lavanda);
-            color: var(--indigo);
-            font-family: 'Inter', sans-serif;
-            margin: 0;
-            padding: 0;
+            background-color: #8482D6;
         }
 
-        .ecard-wrapper {
-            max-width: 480px;
-            margin: 0 auto;
-            background-color: var(--lavanda);
-            min-height: 100vh;
-            box-shadow: 0 20px 50px rgba(22, 20, 44, 0.25);
+        .circulo {
+            border-radius: 100%;
+            border: solid 4px #C6FF24;
         }
 
-        .header-foto {
+        .qr-borde {
+            border-radius: 12px;
+            border: solid 2px #16142C;
             background-color: #ffffff;
-            width: 100%;
-            text-align: center;
-            overflow: hidden;
+            padding: 4px;
         }
 
-        .header-foto img {
-            width: 100%;
-            max-height: 340px;
-            object-fit: cover;
-            object-position: top center;
-            display: block;
+        .caja1 {
+            background-color: #8482D6;
+            border-bottom: solid 2px #16142C;
         }
 
-        .hero-identidad {
-            background-color: var(--lavanda);
-            padding: 28px 20px 22px 20px;
-            border-bottom: 1.5px solid var(--indigo);
-        }
-
-        .nombre-titulo {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 800;
-            font-size: 1.65rem;
-            line-height: 1.05;
-            color: var(--indigo);
-            text-transform: uppercase;
-            letter-spacing: -0.02em;
-            margin-bottom: 6px;
-        }
-
-        .subtitulo-rol {
-            font-size: 0.9rem;
-            font-weight: 500;
-            color: var(--indigo);
-            margin-bottom: 12px;
-        }
-
-        .social-icons a {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            width: 34px;
-            height: 34px;
-            border-radius: 8px;
-            background-color: var(--indigo);
-            color: var(--lavanda);
-            text-decoration: none;
-            font-size: 1.1rem;
-            margin-right: 6px;
-            transition: transform 0.2s ease, background-color 0.2s ease;
-        }
-
-        .social-icons a:hover {
-            background-color: var(--voltio);
-            color: var(--indigo);
-            transform: translateY(-2px);
-        }
-
-        .proyectos-grid {
-            padding: 18px 14px;
-        }
-
-        .seccion-titulo {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 800;
-            font-size: 1.25rem;
-            color: var(--indigo);
-            letter-spacing: 0.03em;
-            margin-bottom: 14px;
-        }
-
-        .card-ecard {
-            background-color: var(--indigo);
+        .boton {
+            background-color: #16142C;
+            border: solid 1px #16142C;
             border-radius: 20px;
-            padding: 16px 14px;
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            box-shadow: 0 8px 20px rgba(22, 20, 44, 0.2);
-            transition: transform 0.2s ease;
-        }
-
-        .card-ecard:hover {
-            transform: translateY(-3px);
-        }
-
-        .card-numero {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 800;
-            font-size: 1.75rem;
-            color: var(--voltio);
-            line-height: 1;
-            margin-bottom: 8px;
-        }
-
-        .card-titulo {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 700;
-            font-size: 1rem;
             color: #ffffff;
-            line-height: 1.2;
-            margin-bottom: 4px;
         }
 
-        .card-sub {
-            font-size: 0.75rem;
-            color: #b4b2d8;
-            margin-bottom: 14px;
+        .boton:hover {
+            background-color: #C6FF24;
+            border-color: #C6FF24;
+            color: #16142C;
         }
 
-        .botones-grupo {
-            display: flex;
-            gap: 6px;
+        .card {
+            height: 230px;
+            margin-top: 15px;
+            padding: 15px;
+            background-color: #16142C;
+            border: solid 1px #16142C;
+            border-radius: 20px;
+        }
+
+        .btn-card {
+            background-color: #C6FF24;
+            border: solid 1px #C6FF24;
+            color: #16142C;
+            font-weight: bold;
+            border-radius: 20px;
             margin-top: auto;
+            margin-bottom: 5px;
         }
 
-        .btn-voltio {
-            flex: 1;
-            background-color: var(--voltio);
-            color: var(--indigo);
-            font-weight: 700;
-            font-size: 0.72rem;
-            border-radius: 50px;
-            padding: 6px 8px;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 4px;
-            border: 1.5px solid var(--voltio);
-            transition: opacity 0.2s;
-        }
-
-        .btn-voltio:hover {
-            opacity: 0.9;
-            color: var(--indigo);
-        }
-
-        .btn-outline-lavanda {
-            flex: 1;
-            background-color: transparent;
-            color: #ffffff;
-            font-weight: 600;
-            font-size: 0.72rem;
-            border-radius: 50px;
-            padding: 6px 8px;
-            text-decoration: none;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 4px;
-            border: 1.5px solid rgba(255, 255, 255, 0.65);
-            transition: border-color 0.2s, color 0.2s;
-        }
-
-        .btn-outline-lavanda:hover {
-            border-color: var(--voltio);
-            color: var(--voltio);
-        }
-
-        .footer-ecard {
-            text-align: center;
-            padding: 18px 15px 28px 15px;
-            color: var(--indigo);
-            font-size: 0.8rem;
-            font-weight: 600;
-            border-top: 1px solid rgba(22, 20, 44, 0.2);
-            margin-top: 10px;
+        .btn-card:hover {
+            background-color: #ffffff;
+            border-color: #ffffff;
+            color: #16142C;
         }
     </style>
 </head>
 
 <body>
-    <div class="ecard-wrapper">
-        <div class="container-fluid p-0">
-            
-            <div class="row g-0">
-                <div class="col-12 header-foto">
-                    <img src="./img/foto_perfil.webp" alt="foto de perfil">
+    <div class="container-fluid p-0">
+        <div class="row g-0">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12">
+                <img src="./img/foto_perfil.webp" alt="Foto Perfil" width="100%" style="display: block;">
+            </div>
+        </div>
+
+        <div class="caja1">
+            <div class="row p-3 align-items-center">
+                <div class="col-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3">
+                    <img src="./img/logo.webp" width="100%" alt="Logo" class="img-fluid circulo">
+                </div>
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6" style="color: #16142C;">
+                    <h1 style="color: #16142C; font-weight: 800; font-size: 22px; margin-bottom: 4px;">LIN SAI DANIELA ZAMBRANO</h1>
+                    <p style="margin-bottom: 0; font-weight: 500; font-size: 14px;">Estudiante ADSO / Software Developer</p>
+                </div>
+                <div class="col-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3">
+                    <img src="./img/qrcode_github.com.webp" width="100%" alt="QR" class="img-fluid qr-borde">
                 </div>
             </div>
 
-            <div class="row g-0 hero-identidad">
-                <div class="col-4 col-sm-5 d-flex align-items-center justify-content-center">
+            <div class="row pb-3">
+                <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-12 col-xxl-12 d-flex justify-content-center align-items-center">
+                    <div class="btn" aria-label="Redes sociales">
+                        <a class="btn boton" href="https://github.com/linzam31" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> GitHub
+                        </a>
+                        <a class="btn boton" href="https://www.linkedin.com/" target="_blank">
+                            <img src="./img/linkedin.webp" width="20px" alt=""> LinkedIn
+                        </a>
+                        <a class="btn boton" href="https://mail.google.com" target="_blank">
+                            <img src="./img/email.webp" width="20px" alt=""> Email
+                        </a>
+                    </div>
                 </div>
-                <div class="col-8 col-sm-7 text-start">
-                    <h1 class="nombre-titulo">LIN SAI DANIELA<br>ZAMBRANO</h1>
-                    <p class="subtitulo-rol">Estudiante ADSO / Software Developer</p>
-                    <div class="social-icons">
-                        <a href="https://github.com/linzam31" target="_blank" aria-label="GitHub">
-                            <i class="bi bi-github"></i>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <h1 style="color: #16142C; margin-top: 20px; font-weight: 800; font-size: 24px;">PROYECTOS</h1>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">01</h1>
+                        <h5 style="color: #ffffff;">Zentheris Prototype</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">React • Python</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/Zentheris-Prototype" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
                         </a>
-                        <a href="https://www.linkedin.com/" target="_blank" aria-label="LinkedIn">
-                            <i class="bi bi-linkedin"></i>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">02</h1>
+                        <h5 style="color: #ffffff;">Gestor Usuarios</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">HTML • CSS • Python</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/Gest_Usu_DanielaZ.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
                         </a>
-                        <a href="mailto:tu-correo@ejemplo.com" aria-label="Portafolio">
-                            <i class="bi bi-briefcase-fill"></i>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">03</h1>
+                        <h5 style="color: #ffffff;">Taller Validación</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">HTML • CSS • JS</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/tallervali_d.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">04</h1>
+                        <h5 style="color: #ffffff;">Calculadora</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">HTML • CSS • JS</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/Calculadora_C_Daniela.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">05</h1>
+                        <h5 style="color: #ffffff;">Fundamentos de React</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">HTML • CSS • JS</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/fundamentos-de-react.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">06</h1>
+                        <h5 style="color: #ffffff;">Chat Bot</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">HTML • CSS • Python</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/chatbot_python_D.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">07</h1>
+                        <h5 style="color: #ffffff;">Guarda Prompts</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">Python • HTML</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/guarda_prompts_D.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">08</h1>
+                        <h5 style="color: #ffffff;">Primera Flecbox</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">HTML</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/miprimeraflex-box.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">09</h1>
+                        <h5 style="color: #ffffff;">Sistema Hoja de Vida</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">JS • HTML • CSS</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/Sistema-Hoja-de-Vida_D.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6">
+                    <div class="card">
+                        <h1 style="color: #C6FF24; font-size: 36px; font-weight: bold;">10</h1>
+                        <h5 style="color: #ffffff;">API Hoja de Vida</h5>
+                        <p style="color: #b4b2d8; font-size: 14px;">Python</p>
+                        <a class="btn btn-card" href="https://github.com/linzam31/api-hoja-vida.git" target="_blank">
+                            <img src="./img/github.webp" width="20px" alt=""> Repo Github
                         </a>
                     </div>
                 </div>
             </div>
 
-            <div class="proyectos-grid">
-                <h2 class="seccion-titulo">PROYECTOS GITHUB</h2>
-                <div class="row g-3">
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">01</div>
-                                <h3 class="card-titulo">Zentheris Prototype</h3>
-                                <p class="card-sub">React • Python</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31/Zentheris-Prototype" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31/Zentheris-Prototype" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">02</div>
-                                <h3 class="card-titulo">Proyecto 02</h3>
-                                <p class="card-sub">HTML • CSS • JS</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">03</div>
-                                <h3 class="card-titulo">Proyecto 03</h3>
-                                <p class="card-sub">Python • API</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">04</div>
-                                <h3 class="card-titulo">Proyecto 04</h3>
-                                <p class="card-sub">React • JS</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">05</div>
-                                <h3 class="card-titulo">Proyecto 05</h3>
-                                <p class="card-sub">Bootstrap • HTML</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">06</div>
-                                <h3 class="card-titulo">Proyecto 06</h3>
-                                <p class="card-sub">JavaScript • DOM</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">07</div>
-                                <h3 class="card-titulo">Proyecto 07</h3>
-                                <p class="card-sub">Python • Backend</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">08</div>
-                                <h3 class="card-titulo">Proyecto 08</h3>
-                                <p class="card-sub">CSS • Flexbox</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">09</div>
-                                <h3 class="card-titulo">Proyecto 09</h3>
-                                <p class="card-sub">HTML • CSS • PWA</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="col-6">
-                        <div class="card-ecard">
-                            <div>
-                                <div class="card-numero">10</div>
-                                <h3 class="card-titulo">Proyecto 10</h3>
-                                <p class="card-sub">Fullstack • ADSO</p>
-                            </div>
-                            <div class="botones-grupo">
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-voltio"><i class="bi bi-link-45deg"></i> Deploy</a>
-                                <a href="https://github.com/linzam31?tab=repositories" target="_blank" class="btn-outline-lavanda"><i class="bi bi-github"></i> Repo</a>
-                            </div>
-                        </div>
-                    </div>
-
-                </div>
+            <div class="row">
+                <footer style="margin-top: 20px; padding-top: 15px; margin-bottom: 20px; text-align: center; border-top: solid 1px #16142C; color: #16142C; font-weight: 600;">
+                    ADSO • SENA • 3262320
+                </footer>
             </div>
-
-            <footer class="footer-ecard">
-                ADSO • Servicio Nacional de Aprendizaje SENA
-            </footer>
-
         </div>
     </div>
 
